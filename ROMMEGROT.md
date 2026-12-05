@@ -1,21 +1,29 @@
-* 1 Quart FRESH cream (Not Ultra Pasturized)*
-* 1 Cup flour
-* 1 Tablespoon sugar
-* 1 teaspoon salt
-* 3.5 cups whole milk scalded
+# Rommegrot
+*From Hostfest 2024 — First Lutheran*
 
-Heat cream over medium heat for 15-20 minutes (do not boil).
+**Yield:** Approximately 1¾ quarts  
+**Source:** First Lutheran, Hostfest 2024
 
-When it starts to bubble slightly whisk in flour, sugar, salt.
+## Ingredients
 
-Contniue cooking and beating until thickened.
+- 1 quart fresh cream (not ultra-pasteurized)
+- 1 cup all-purpose flour
+- 1 tablespoon sugar
+- 1 teaspoon salt
+- 3½ cups whole milk, scalded
 
-Add hot milk about a cup at a time, and beat until smooth after each addition.
+## Instructions
 
-When all the milk has been added, continue cooking over medium heat while whipping for 3-4 minutes.
+1. **Heat the cream.** Pour the fresh cream into a large saucepan and heat over medium heat for 15–20 minutes. Do not allow it to boil.
 
-Strain through strainer.
+2. **Add the dry ingredients.** When the cream begins to bubble slightly, whisk in the flour, sugar, and salt.
 
-Yield: Approx 1.75 Quarts 
+3. **Thicken the mixture.** Continue cooking, beating constantly, until the mixture thickens.
 
-Source: First Lutheran, at Host Fest 2024
+4. **Add the milk.** Gradually whisk in the hot, scalded milk, approximately 1 cup at a time. Beat until smooth after each addition before adding more.
+
+5. **Finish cooking.** Once all the milk has been incorporated, continue cooking over medium heat, whipping constantly for another 3–4 minutes.
+
+6. **Strain.** Pour the finished gravy through a strainer to remove any lumps.
+
+**Enjoy!**
