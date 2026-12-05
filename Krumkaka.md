@@ -1,29 +1,42 @@
-## Krumkaka ##
-Makes at least 24
-#### By Marilyn Bailey ####
-* 3 Eggs  
-* 1/2 Cup Sugar  
-* 1/2 cup melted butter  
-* 1/2 cup flour  
-* 1 tsp vanilla or almond extract
+# Krumkaka/Krumkake
 
-### Directions ###
-1. Beat eggs
-2. Add sugar and beat
-3. add butter 
-4. add flour
-5. add vanilla
-6. beat until combined
-7. Turn iron on medium heat
-8. 1 tsp mixture should approximately make the right size for the grill
-9. cook
+**Makes:** Approximately 25–30 cookies (at least 24)
 
-makes about 25-30 (depending on size)
+**By:** Marilyn Bailey  
+**Made by:** The Bailey Family
 
-### Modifiers
-#### By Tyson Bailey
-* Add 2 tsp ground anise
-* 1 tsp Brandy (or orange juice)
-* After done cooking roll in cinnamon/sugar mix
+## Ingredients
 
+- 3 eggs
+- ½ cup sugar
+- ½ cup butter, melted
+- ½ cup flour
+- 1 teaspoon vanilla or almond extract
 
+## Directions
+
+1. Beat the eggs until well combined.
+2. Add the sugar and beat until incorporated.
+3. Mix in the melted butter.
+4. Add the flour and mix until combined.
+5. Stir in the vanilla or almond extract.
+6. Beat until the batter is smooth.
+7. Preheat the krumkaka iron over medium heat.
+8. Place approximately 1 teaspoon of batter onto the center of the iron. Adjust the amount as needed to fit your iron.
+9. Cook until lightly golden and cooked through.
+10. Carefully remove and roll while still warm, if desired.
+
+---
+
+## New Mexico Style Variation
+
+**By:** Tyson Bailey
+
+Add the following ingredients to the original recipe:
+
+- 2 teaspoons ground anise
+- 1 teaspoon brandy (or orange juice)
+
+**Finishing Touch:**
+
+After cooking, roll the warm krumkaka in a cinnamon-sugar mixture for a New Mexico-inspired twist.
