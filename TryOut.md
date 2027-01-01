@@ -1,3 +1,16 @@
+# Instapot
+1. Page 23 Savory Breakfast Porrige
+2. Page 27 Bacon and Egg Strata
+3. Page 29 Sausage and Cheese Frittatan
+4. Page 30 Potato and Pepper Frittata
+5. Page 38 Quick Zucchini Ratatouille
+6. Page 39 Charred Corn on the Cob
+7. Page 40 Corn Pudding
+8. Sesame Bok Choy
+9. ...more
+
+
+
 # TBD
 
 http://www.recipetineats.com/magic-3-layer-custard-cake/
