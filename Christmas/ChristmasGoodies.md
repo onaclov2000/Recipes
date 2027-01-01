@@ -19,6 +19,23 @@
 10. Turtle Pretzels
 11. [Oreo Cookie Balls](http://www.snackworks.com/recipe/oreo-cookie-balls-126799.aspx)
 
+# 2026
+1. Bohemian Tea
+2. Krumkake
+3. [Biscochitos](https://somethewiser.com/2014/12/biscochitos-traditional-new-mexican-cookies.html)
+4. [Rommegrot](https://github.com/onaclov2000/Recipes/blob/master/ROMMEGROT.md) (Made for Scandanavian Potluck)
+5. turtle pretzels
+6. almond bark pretzels
+7. Lefse
+8. chocolate chip cookies (2 times, sammy and kyle)
+9. gingerbread cookies
+10. chex mix
+11. [Oreo Cookie Balls](http://www.snackworks.com/recipe/oreo-cookie-balls-126799.aspx)
+12. Millionaire Bars (turned out pretty not great)
+13. Spritz Cookies (made them like sugar cookies though, I couldn't get the spritz device to work right)
+14. Bread
+
+
 # 2025
 1. Bohemian Tea
 2. Krumkake (four batches at least?)
