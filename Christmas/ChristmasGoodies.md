@@ -13,7 +13,7 @@
 10. chex mix
 11. [Oreo Cookie Balls](http://www.snackworks.com/recipe/oreo-cookie-balls-126799.aspx)
 12. Millionaire Bars (turned out pretty not great)
-13. Spritz Cookies (made them like sugar cookies though, I couldn't get the spritz device to work right)
+13. [Spritz Cookies](https://github.com/onaclov2000/Recipes/blob/master/Christmas/Spritz_Cookies.md)
 14. Christmas Bread
 15. [Pepperoncini Beef Sandwiches](https://github.com/onaclov2000/Recipes/blob/master/Christmas/Pepperoncini_Beef_Sandwiches.md)
 16. Lasagna
