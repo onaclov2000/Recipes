@@ -1,29 +1,10 @@
-## Breakfast ##
-[French Toast Bake](https://github.com/onaclov2000/Recipes/blob/master/FrenchToastBake.md)
 
-## Lunch ##
-
-## Dinner ##
-
-## Snacks ##
-1. Almond Bark Pretzels
-<<Put link here to each item
-2. [Krumkake](https://github.com/onaclov2000/Recipes/blob/master/Krumkaka.md)
-3. [Lefsa](https://github.com/onaclov2000/Recipes/blob/master/Lefsa.md)
-4. Sandbakkles (or is it sun?)
-5. FlatBread
-6. Sugar Cookies
-7. Toffee
-8. Chex Mix
-9. Gingerbread Cookies
-10. Turtle Pretzels
-11. [Oreo Cookie Balls](http://www.snackworks.com/recipe/oreo-cookie-balls-126799.aspx)
 
 # 2026
 1. Bohemian Tea
 2. Krumkake
 3. [Biscochitos](https://somethewiser.com/2014/12/biscochitos-traditional-new-mexican-cookies.html)
-4. [Rommegrot](https://github.com/onaclov2000/Recipes/blob/master/ROMMEGROT.md) (Made for Scandanavian Potluck)
+4. [Rommegrot](https://github.com/onaclov2000/Recipes/blob/master/Christmas/ROMMEGROT.md) (Made for Scandanavian Potluck)
 5. turtle pretzels
 6. almond bark pretzels
 7. Lefse
@@ -34,6 +15,8 @@
 12. Millionaire Bars (turned out pretty not great)
 13. Spritz Cookies (made them like sugar cookies though, I couldn't get the spritz device to work right)
 14. Bread
+15. [Pepperoncini Beef Sandwiches](https://github.com/onaclov2000/Recipes/blob/master/Christmas/Pepperoncini_Beef_Sandwiches.md)
+16. Lasagna
 
 
 # 2025
@@ -41,7 +24,7 @@
 2. Krumkake (four batches at least?)
 3. Biscochitos
 4. Almond Bark candycane
-5. [Rommegrot](https://github.com/onaclov2000/Recipes/blob/master/ROMMEGROT.md)
+5. [Rommegrot](https://github.com/onaclov2000/Recipes/blob/master/Christmas/ROMMEGROT.md)
 6. turtle pretzels
 7. almond bark pretzels
 8. lefse
@@ -106,5 +89,24 @@ Dinner:
 5. Minit cheesecakes
 6. Mini Buttermilk Pies
 7. Krumkake
+
+
+## Breakfast ##
+[French Toast Bake](https://github.com/onaclov2000/Recipes/blob/master/FrenchToastBake.md)
+
+
+## Snacks ##
+1. Almond Bark Pretzels
+<<Put link here to each item
+2. [Krumkake](https://github.com/onaclov2000/Recipes/blob/master/Krumkaka.md)
+3. [Lefsa](https://github.com/onaclov2000/Recipes/blob/master/Lefsa.md)
+4. Sandbakkles (or is it sun?)
+5. FlatBread
+6. Sugar Cookies
+7. Toffee
+8. Chex Mix
+9. Gingerbread Cookies
+10. Turtle Pretzels
+11. [Oreo Cookie Balls](http://www.snackworks.com/recipe/oreo-cookie-balls-126799.aspx)
 8. Cookie Balls
 9. Coconut Stacks
