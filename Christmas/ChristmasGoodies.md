@@ -9,7 +9,7 @@
 6. almond bark pretzels
 7. [Lefse](https://github.com/onaclov2000/Recipes/blob/master/Christmas/Lefsa.md)
 8. [chocolate chip cookies](https://github.com/onaclov2000/Recipes/blob/master/ChocolateChipCookies.md) (2 times, sammy and kyle)
-9. gingerbread cookies
+9. gingerbread cookies (NOTE DO NOTE USE GINGER BREAD COOKIE BIBLE RECIPE, we use it every year and are never impressed)
 10. chex mix
 11. [Oreo Cookie Balls](http://www.snackworks.com/recipe/oreo-cookie-balls-126799.aspx)
 12. Millionaire Bars (turned out pretty not great)
